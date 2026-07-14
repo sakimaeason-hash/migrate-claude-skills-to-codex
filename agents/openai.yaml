@@ -1,0 +1,4 @@
+interface:
+  display_name: "迁移 Claude Skills 到 Codex"
+  short_description: "将 Claude Skills 安全迁移为可验证的 Codex Skills"
+  default_prompt: "Use $migrate-claude-skills-to-codex to migrate these Claude skills into Codex-compatible skills."
